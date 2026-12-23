@@ -387,6 +387,7 @@
 - [rxjs-websockets](https://github.com/insidewhy/rxjs-websockets) — Flexible, cold-observable-based WebSocket library for RxJS. Supports browser and Node.js.
 - [rxjs-for-await](https://github.com/benlesh/rxjs-for-await) — Makes RxJS Observables work with async-await `for await...of` loops via AsyncIterables by Ben Lesh.
 - [subscribable-things](https://github.com/nicedoc/subscribable-things) — Collection of reactive wrappers for browser APIs (mediaDevices, mediaQueryMatch, IntersectionObserver, MutationObserver, ResizeObserver).
+- [@telperion/rx-utils](https://github.com/telperiontech/telperion/tree/main/libs/rx-utils) — Operators and helpers for RxJS: caching and replaying by key, a serial queue, and conversions to and from async iterables and to readable streams.
 
 ### Angular-Specific Utilities
 
@@ -430,6 +431,7 @@
 - [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Production-ready GraphQL client for Angular with native RxJS integration. `.valueChanges` returns Observables.
 - [apollo-client-rxjs](https://github.com/kamilkisiela/apollo-client-rxjs) — Wraps Apollo Client queries as RxJS Observables.
 - [reactive-graphql](https://github.com/mesosphere/reactive-graphql) — Standalone GraphQL implementation built around RxJS.
+- [@telperion/reactive-storage](https://github.com/telperiontech/telperion/tree/main/libs/reactive-storage) — localStorage, sessionStorage, cookies, IndexedDB and `chrome.storage` as Observables, in step across tabs.
 
 ## Books
 
